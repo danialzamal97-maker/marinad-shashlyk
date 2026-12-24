@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="kk"><head><meta charset="utf-8"><title>Жанында: көмек платформасы</title>
-<meta name="claude:search" content="«Жанында» — көмекке мұқтаж адамдар мен еріктілерді байланыстыратын платформаның прототипі, қазақ тілінде. Келуші өтінішін өз сөзімен жазады, браузердегі модель оның түрі мен жеделдігін анықтап, лайықты үш еріктіні ұсынады. Ерікті болып тіркелу, инфографика, бейнеролик, промпттар және ЖИ этикасы бар. Сары, жасыл және маржан түсті безендірілген сайт. Volunteer matching, волонтерлік.">
+<meta name="claude:search" content="«Жанында» — көмекке мұқтаж адамдар мен еріктілерді байланыстыратын платформаның прототипі, қазақ тілінде. Келуші өтінішін өз сөзімен жазады, браузердегі модель оның түрі мен жеделдігін анықтап, лайықты үш еріктіні ұсынады. Ерікті болып тіркелу, презентация, инфографика, бейнеролик, промпттар, QR-кодтар және ЖИ этикасы бар. Сары, жасыл және маржан түсті безендірілген сайт. Volunteer matching, волонтерлік.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Geologica:wght@400..800&family=Golos+Text:wght@400..700&display=swap" rel="stylesheet">
 <style>
@@ -59,8 +59,15 @@ video{width:100%;border-radius:18px;background:#0b3b3c;aspect-ratio:16/9;margin-
 footer{background:#0b3b3c;color:#fff6df;padding:36px max(5vw,16px)}footer .in{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
 .src li{margin-bottom:8px}.src{padding-left:20px;font-size:15px;overflow-wrap:anywhere}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.goals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px clamp(24px,4vw,60px);margin-top:32px}@media(max-width:700px){.goals{grid-template-columns:minmax(0,1fr)}}.goals p,.brandrow p{color:var(--soft);margin-top:6px}
+.brandrow{display:grid;grid-template-columns:240px minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center;margin-top:52px}.brandrow .em{background:#ffcf4d;border-radius:24px;padding:36px}@media(max-width:600px){.brandrow{grid-template-columns:minmax(0,1fr)}.brandrow .em{max-width:220px}}
+.sw{display:flex;gap:12px;margin-top:18px}.sw span{flex:1;border-radius:14px;padding:14px;font-size:14px;font-weight:600;min-height:72px}
+.deck{margin-top:28px;background:#0b3b3c;border-radius:18px;overflow:hidden}.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.track>*{flex:0 0 100%;scroll-snap-align:center;aspect-ratio:16/9;width:100%;height:auto;object-fit:contain;margin:0;border-radius:0}
+.ctl{display:flex;align-items:center;gap:12px;margin-top:14px;flex-wrap:wrap}.ctl button{background:#ffcf4d;color:#0b3b3c}.ctl button:disabled{opacity:.4;cursor:default}.ctl span{font-weight:600;min-width:76px;text-align:center}.ctl .full{margin-left:auto}@media(max-width:480px){.ctl .full{margin:0;flex:1 0 100%}}
+.deck:fullscreen{border-radius:0;margin:0}.deck:fullscreen .track{height:100%}.deck:fullscreen .track>*{height:100%;aspect-ratio:auto}
+.qrs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:32px;text-align:center}@media(max-width:800px){.qrs{grid-template-columns:repeat(2,minmax(0,1fr))}}.qrs img{width:100%;height:auto;border-radius:14px}.qrs a{display:block;font:700 18px Geologica,Arial;padding:12px 0}
 </style></head><body>
-<header><div class="in"><a class="brand" href="#bas"><span id="lg"></span>Жанында</a><nav aria-label="Бөлімдер"><a href="#komek">Көмек сұрау</a><a href="#erikti">Ерікті болу</a><a href="#qalai">Қалай жұмыс істейді</a><a href="#derek">Деректер</a><a href="#beine">Бейнеролик</a><a href="#prompt">Промпттар</a><a href="#etika">Этика</a></nav></div></header>
+<header><div class="in"><a class="brand" href="#bas"><span id="lg"></span>Жанында</a><nav aria-label="Бөлімдер"><a href="#komek">Көмек сұрау</a><a href="#erikti">Ерікті болу</a><a href="#joba">Жоба туралы</a><a href="#slaid">Презентация</a><a href="#beine">Бейнеролик</a><a href="#derek">Деректер</a><a href="#prompt">Промпттар</a><a href="#etika">Этика</a><a href="#qr">QR</a></nav></div></header>
 <main>
 <section class="hero" id="bas"><div class="txt"><h1>Көмек бір хабарлама жерде</h1><p>Не керек екенін өз сөзіңізбен жазыңыз. «Жанында» өтінішті түсініп, маңайдағы лайықты еріктіні ұсынады.</p><div class="row"><a class="btn" href="#komek">Көмек сұрау</a><a class="btn alt" href="#erikti">Ерікті болу</a></div></div><div class="art" id="art"></div></section>
 
@@ -77,6 +84,11 @@ footer{background:#0b3b3c;color:#fff6df;padding:36px max(5vw,16px)}footer .in{di
 
 <section class="band" id="qalai"><div class="in"><h2>Өтініштен кездесуге дейін</h2><ol class="steps" id="steps"></ol></div></section>
 
+<section class="band" id="joba" style="padding-top:0"><div class="in"><h2>Жоба туралы</h2><p class="lead">Көмектескісі келетін адам мен мұқтаж адам бір-бірін таба алмайды. «Жанында» екеуін бір хабарламамен табыстырады.</p><div class="goals" id="goals"></div>
+<div class="brandrow"><div class="em" id="em"></div><div><h3>Эмблема және бренд</h3><p>Бір-біріне еңкейген екі адам Volunteer сөзінің V әрпін құрайды. Маржан түс еріктіні, жасыл түс көмек алушыны білдіреді. Слоганы: «Көмек бір хабарлама жерде».</p><div class="sw"><span style="background:#0f5b5a;color:#fff6df">Жасыл #0F5B5A</span><span style="background:#ffcf4d;color:#0b3b3c">Сары #FFCF4D</span><span style="background:#f4603f;color:#0b3b3c">Маржан #F4603F</span></div></div></div></div></section>
+
+<section class="band deep" id="slaid"><div class="in"><h2>Презентация</h2><div class="deck" id="deck"><div class="track" id="track" tabindex="0" aria-label="Презентация слайдтары"></div></div><div class="ctl"><button type="button" id="prev">Алдыңғы</button><span id="num" role="status">1 / 11</span><button type="button" id="next">Келесі</button><button type="button" class="full" id="full">Толық экран</button></div></div></section>
+
 <section class="band sun" id="beine"><div class="in"><h2>Айгүл апа мен Арманның хикаясы</h2><video id="film" controls playsinline preload="metadata" poster="poster.jpg" src="film.mp4"></video><p class="small" style="margin-top:12px">Кейіпкерлер ойдан шығарылған. Дауыс: Microsoft Edge TTS, «Дәулет».</p></div></section>
 
 <section class="band" id="derek"><div class="in"><h2>Еріктілер 2020 жылдан бері он есе көбейді</h2><p class="lead">Көмектескісі келетін адам көп. Енді оларды нақты мұқтаж адаммен жылдам байланыстыру керек.</p><div class="two" style="margin-top:34px" id="charts"></div><div class="figs" id="figs"></div>
@@ -85,6 +97,7 @@ footer{background:#0b3b3c;color:#fff6df;padding:36px max(5vw,16px)}footer .in{di
 <section class="band" id="prompt" style="padding-top:0"><div class="in two"><div><h2>Жоба қалай жасалды</h2><p class="lead">Негізгі тапсырмалардың құрылымдалған нұсқасы. Көшіріп алып, нәтижені өзіңіз қайталап көре аласыз.</p><div id="tools" style="margin-top:26px"></div></div><div id="pr"></div></div></section>
 
 <section class="band deep" id="etika"><div class="in"><h2>Соңғы шешімді адам қабылдайды</h2><p class="lead">ЖИ тек ұсынады. Қате жіберуі мүмкін екенін ескеріп, мына ережелерді енгіздік.</p><div class="eth" id="eth"></div></div></section>
+<section class="band" id="qr"><div class="in"><h2>Телефоннан ашу</h2><div class="qrs" id="qrs"></div></div></section>
 </main>
 <footer><div class="in"><a class="brand" href="#bas"><span id="lg2"></span>Жанында</a><p>AI Volunteer жобасы, «Жасанды интеллект негіздері» пәні. Оқу прототипі: еріктілер тізімі ойдан құрастырылған.</p><p>Шұғыл жағдайда: <a href="tel:112">112</a></p></div></footer>
 <script src="art.js"></script><script src="ml.js"></script>
@@ -134,6 +147,21 @@ const P=[['Идея мен бренд','Сен әлеуметтік жобала
 $('pr').innerHTML=P.map((p,i)=>`<details ${i?'':'open'}><summary>${p[0]}</summary><pre>${p[1]}</pre><button type="button" class="copy" data-p="${i}">Көшіру</button></details>`).join('');
 $('pr').onclick=async e=>{const b=e.target.closest('[data-p]');if(!b)return;try{await navigator.clipboard.writeText(P[b.dataset.p][1]);b.textContent='Көшірілді'}catch(x){b.textContent='Мәтінді белгілеп көшіріңіз'}setTimeout(()=>b.textContent='Көшіру',1800)};
 $('eth').innerHTML=[['Шұғыл жағдайды өткізіп жібермеу','«Жүрегім ауырып тұр» деген сияқты хабарламада ерікті ұсынылмайды, бірден 112 нөмірі көрсетіледі.'],['Түсіндірмесі бар ұсыныс','Модель қай сөзге сүйенгенін және ұпайдың қалай құралғанын көрсетеді. Қате болса, адам түрін өзі өзгертеді.'],['Жеке деректі қорғау','Өтініш мәтіні құрылғыда өңделеді. Мекенжай, ЖСН не диагноз сұралмайды.'],['Қауіпсіз кездесу','Нақты іске қосылғанда еріктінің жеке басы тексеріліп, екі жақ та пікір қалдыруы керек.'],['Дерекпен салыстыру','Әр сан дереккөзімен берілді. Есептелген мән мен әдіс айырмашылығы бөлек жазылды.'],['Авторлық құқық','Суреттер осы жобаға арнап салынды, қаріптер ашық лицензиялы. ЖИ қолданылған жерлер ашық көрсетілді.']].map(e=>`<div><h3>${e[0]}</h3><p style="margin-top:6px">${e[1]}</p></div>`).join('');
+$('em').innerHTML=A.svg(A.logo(),'4 0 92 98','role="img" aria-label="Жанында эмблемасы"');
+$('goals').innerHTML=[['Мәселе','Қарт адамға ұзақ форма толтыру қиын. Ерікті маңайында кімге көмек керегін білмейді.'],['Мақсатты аудитория','Жалғызбасты қарттар, мүгедектігі бар адамдар, көпбалалы отбасылар және студент еріктілер.'],['Мақсат','Бір сөйлем өтініш бойынша дағдысы, ауданы, уақыты сай еріктіні бірден ұсыну.'],['Күтілетін нәтиже','Жұмыс істейтін сайт-прототип және қазақша өтінішті танитын модель.']].map(g=>`<div><h3>${g[0]}</h3><p>${g[1]}</p></div>`).join('');
+const SL=['Титул беті','Мәселе мен мақсат','Ұсынылған шешім','ЖИ құралдары мен промпттар','Эмблема және дизайн','Сайт','Бейнеролик','Инфографика','Сыни бағалау және ЖИ этикасы','QR-кодтар','Қорытынды және дереккөздер'],tr=$('track');
+tr.innerHTML=SL.map((t,i)=>i===6?'<video id="film2" controls playsinline preload="none" poster="poster.jpg" src="film.mp4" aria-label="Бейнеролик"></video>':`<img src="slides/${i+1}.jpg" alt="${i+1}-слайд: ${t}" width="1920" height="1080">`).join('');
+let cur=0,want=0;const quiet=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const show=()=>{$('num').textContent=`${cur+1} / ${SL.length}`;$('prev').disabled=!cur;$('next').disabled=cur===SL.length-1;if(cur!==6)$('film2').pause()};
+const go=i=>{want=cur=Math.max(0,Math.min(SL.length-1,i));show();tr.scrollTo({left:cur*tr.clientWidth,behavior:quiet?'auto':'smooth'})};
+let idle;tr.addEventListener('scroll',()=>{clearTimeout(idle);idle=setTimeout(()=>{want=cur=Math.round(tr.scrollLeft/tr.clientWidth);show()},140)},{passive:true});
+const sizeRO=new ResizeObserver(()=>{clearTimeout(idle);cur=want;tr.scrollTo({left:want*tr.clientWidth,behavior:'instant'})});sizeRO.observe(tr);
+$('prev').onclick=()=>go(cur-1);$('next').onclick=()=>go(cur+1);
+const FS=()=>document.fullscreenElement===$('deck');
+addEventListener('keydown',e=>{if(!FS()&&document.activeElement!==tr)return;const d={ArrowRight:1,PageDown:1,ArrowLeft:-1,PageUp:-1}[e.key];if(d){e.preventDefault();go(cur+d)}},true);
+$('full').onclick=async()=>{try{await $('deck').requestFullscreen();tr.focus()}catch(x){$('full').textContent='Бұл құрылғыда қолжетімсіз'}};
+$('deck').addEventListener('click',e=>{if(FS()&&e.target.tagName==='IMG')go(cur+(e.clientX<innerWidth/3?-1:1))});show();
+$('qrs').innerHTML=[['site','Веб-сайт','#bas'],['video','Бейнеролик','#beine'],['prompt','Промпттар','#prompt'],['deck','Презентация','#slaid']].map(q=>`<div><img src="qr_${q[0]}.png" alt="${q[1]} QR-коды" width="360" height="360"><a href="${q[2]}">${q[1]}</a></div>`).join('');
 find();
 }</script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
