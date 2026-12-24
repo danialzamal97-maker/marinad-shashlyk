@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080,height=1920">
+<title>Маринад TikTok жарнамасы</title>
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:RubikL;font-weight:300 900;src:url(assets/fonts/rubik-cyrillic-ext-wght-normal.woff2) format("woff2");unicode-range:U+0460-052F}
+@font-face{font-family:RubikL;font-weight:300 900;src:url(assets/fonts/rubik-cyrillic-wght-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1}
+@font-face{font-family:RubikL;font-weight:300 900;src:url(assets/fonts/rubik-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+:root{--green:#8be31c;--amber:#ffb422;--black:#0b0c0a;--white:#fff}
+*{box-sizing:border-box;margin:0}
+body{background:var(--black)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--black);color:var(--white);font-family:RubikL;font-weight:900;line-height:1}
+.scene{position:absolute;inset:0;overflow:hidden}
+.bg{position:absolute;left:-60px;top:640px;width:1200px;height:1450px;display:block}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,#0b0c0a 0,#0b0c0a 760px,#0b0c0a00 1000px,#0b0c0a00 1500px,#0b0c0ab3 100%)}
+.txt{position:absolute;left:120px;top:305px;width:660px;z-index:6}
+.txt>*{display:block;transform-origin:0 50%;white-space:nowrap}
+.g{color:var(--green)}
+.h{font-size:86px;letter-spacing:-1px}
+.m{font-size:64px;font-weight:800}
+.s{font-size:44px;font-weight:700;line-height:1.2}
+.price{font-size:250px;letter-spacing:-8px;color:var(--green)}
+.price small{font-size:110px;letter-spacing:-2px;margin-left:22px}
+#embers{position:absolute;inset:0;z-index:5;pointer-events:none}
+#shopimg{position:absolute;left:0;top:230px;width:1080px;height:810px}
+.fade{position:absolute;inset:0;background:linear-gradient(180deg,#000 230px,#0000 300px,#0000 860px,#0b0c0a 1030px)}
+ul{list-style:none;padding:0}
+#s3 li{font-size:56px;font-weight:800;padding:13px 0;transform-origin:0 50%}
+#s3 li b{color:var(--amber);display:inline-block;width:112px;font-weight:900}
+.btn{background:var(--green);color:#10200a;font-size:62px;padding:30px 40px;border-radius:26px;width:660px;text-align:center}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="19.8" data-width="1080" data-height="1920">
+
+<section id="s0" class="scene clip" data-start="0" data-duration="3.15" data-track-index="1" data-track-kind="graphics">
+  <img id="b0" class="bg" src="assets/img/bg-cta.jpg" alt=""><div class="shade"></div>
+  <div class="txt"><span class="h" id="t0a">Дайын шашлық</span><span class="price" id="t0b" style="margin-top:20px">350<small>тг</small></span><span class="h" id="t0c" style="margin-top:24px">Жейсің бе?</span></div>
+</section>
+
+<section id="s1a" class="scene clip" data-start="3.15" data-duration="2.2" data-track-index="1" data-track-kind="graphics">
+  <img id="b1a" class="bg" src="assets/img/bg-chicken.jpg" alt=""><div class="shade"></div>
+  <div class="txt"><span class="h" id="t1a">Тауық филесі</span><span class="price" id="t1b" style="margin-top:20px">350<small>тг</small></span></div>
+</section>
+<section id="s1b" class="scene clip" data-start="5.35" data-duration="1.1" data-track-index="1" data-track-kind="graphics">
+  <img id="b1b" class="bg" src="assets/img/bg-coals.jpg" alt=""><div class="shade"></div>
+  <div class="txt"><span class="h" id="t1c" style="font-size:112px">Қанатша</span><span class="price" id="t1d" style="margin-top:20px">500<small>тг</small></span></div>
+</section>
+
+<section id="s2" class="scene clip" data-start="6.45" data-duration="1.95" data-track-index="1" data-track-kind="graphics">
+  <img id="b2" class="bg" src="assets/img/bg-lamb.jpg" alt=""><div class="shade"></div>
+  <div class="txt"><span class="h" id="t2a" style="font-size:112px">Қой еті</span><span class="price" id="t2b" style="margin-top:20px">750<small>тг</small></span></div>
+</section>
+
+<section id="s3" class="scene clip" data-start="8.4" data-duration="3.9" data-track-index="1" data-track-kind="graphics">
+  <img id="b3" class="bg" src="assets/img/bg-hook.jpg" alt=""><div class="shade" style="background:linear-gradient(180deg,#0b0c0a 0,#0b0c0a 700px,#0b0c0a99 960px,#0b0c0a33 1300px,#0b0c0ab3 100%)"></div>
+  <div class="txt"><span class="m" id="t3a">Достарыңмен келсең</span><span class="h g" id="t3b" style="margin-top:18px">«Дос» сеті</span>
+  <ul style="margin-top:34px"><li id="l1"><b>8</b>шашлық</li><li id="l2"><b>1 л</b>кола</li><li id="l3"><b>2</b>нан</li><li id="l4"><b>+</b>соус</li></ul>
+  <span id="t3c" class="price" style="font-size:180px;margin-top:40px">5 490<small style="font-size:84px">тг</small></span></div>
+</section>
+
+<section id="s4" class="scene clip" data-start="12.3" data-duration="3.35" data-track-index="1" data-track-kind="graphics">
+  <img id="shopimg" src="assets/img/shop.jpg" alt=""><div class="fade"></div>
+  <div class="txt" style="top:1005px"><span class="m g" id="t4a">Каскелен</span><span class="s" id="t4b" style="margin-top:12px">Наурызбай батыр көшесі, 5а</span><span class="m" id="t4c" style="margin-top:32px">Күнде 11:00 – 00:00</span></div>
+</section>
+
+<section id="s5" class="scene clip" data-start="15.65" data-duration="4.15" data-track-index="1" data-track-kind="graphics">
+  <img id="b5" class="bg" src="assets/img/bg-coals.jpg" alt=""><div class="shade" style="background:linear-gradient(180deg,#0b0c0a 0,#0b0c0a 700px,#0b0c0a80 1000px,#0b0c0a40 1300px,#0b0c0a80 100%)"></div>
+  <div class="txt"><span class="g" id="t5a" style="font-size:136px">Маринад</span><span class="h" id="t5b" style="margin-top:44px">Қазір жаз,</span><span class="h" id="t5c" style="margin-top:10px">ыстықтай ал!</span>
+  <span class="btn" id="t5d" style="margin-top:56px">WhatsApp</span><span class="m" id="t5e" style="margin-top:36px">+7 705 237 17 52</span><span class="m" id="t5f" style="margin-top:18px">+7 771 345 24 08</span></div>
+</section>
+
+<canvas id="embers" width="1080" height="1920"></canvas>
+
+<audio id="v0" src="assets/voice/v0.wav" data-start="0.05" data-duration="3.1" data-track-index="3"></audio>
+<audio id="v1" src="assets/voice/v1.wav" data-start="3.2" data-duration="3.25" data-track-index="3"></audio>
+<audio id="v2" src="assets/voice/v2.wav" data-start="6.5" data-duration="1.85" data-track-index="3"></audio>
+<audio id="v3" src="assets/voice/v3.wav" data-start="8.4" data-duration="3.85" data-track-index="3"></audio>
+<audio id="v4" src="assets/voice/v4.wav" data-start="12.35" data-duration="3.3" data-track-index="3"></audio>
+<audio id="v5" src="assets/voice/v5.wav" data-start="15.7" data-duration="2.9" data-track-index="3"></audio>
+<audio id="x0" src="assets/sfx/impact-bass-1.mp3" data-start="0" data-duration="1.5" data-volume="0.4" data-fade-out="0.4" data-track-index="4"></audio>
+<audio id="x1" src="assets/sfx/whoosh-short.mp3" data-start="3.05" data-duration="0.5" data-volume="0.35" data-track-index="4"></audio>
+<audio id="x2" src="assets/sfx/pop.mp3" data-start="4.06" data-duration="0.6" data-volume="0.4" data-track-index="4"></audio>
+<audio id="x3" src="assets/sfx/whoosh.mp3" data-start="5.25" data-duration="0.5" data-volume="0.3" data-track-index="4"></audio>
+<audio id="x4" src="assets/sfx/pop.mp3" data-start="5.88" data-duration="0.5" data-volume="0.4" data-track-index="4"></audio>
+<audio id="x5" src="assets/sfx/whoosh-short.mp3" data-start="6.39" data-duration="0.5" data-volume="0.35" data-track-index="4"></audio>
+<audio id="x6" src="assets/sfx/pop.mp3" data-start="7.14" data-duration="0.6" data-volume="0.4" data-track-index="4"></audio>
+<audio id="x7" src="assets/sfx/whoosh.mp3" data-start="8.3" data-duration="0.5" data-volume="0.3" data-track-index="4"></audio>
+<audio id="x8" src="assets/sfx/impact-bass-1.mp3" data-start="10.76" data-duration="1.4" data-volume="0.4" data-fade-out="0.4" data-track-index="4"></audio>
+<audio id="x9" src="assets/sfx/whoosh-short.mp3" data-start="12.2" data-duration="0.5" data-volume="0.35" data-track-index="4"></audio>
+<audio id="x10" src="assets/sfx/whoosh.mp3" data-start="15.55" data-duration="0.5" data-volume="0.3" data-track-index="4"></audio>
+<audio id="x11" src="assets/sfx/pop.mp3" data-start="16.2" data-duration="0.6" data-volume="0.4" data-track-index="4"></audio>
+</div>
+<script>
+window.__timelines=window.__timelines||{};
+const tl=gsap.timeline({paused:true});
+// Фото: баяу жақындау
+const zoom=(id,at,d,a,b,x=0)=>tl.fromTo(id,{scale:a,x:0},{scale:b,x,duration:d,ease:"none"},at);
+zoom("#b0",0,3.15,1,1.16);zoom("#b1a",3.15,2.2,1.18,1.04);zoom("#b1b",5.35,1.1,1,1.09);
+zoom("#b2",6.45,1.95,1.16,1.02);zoom("#b3",8.4,3.9,1,1.12);zoom("#shopimg",12.3,3.35,1,1.05);zoom("#b5",15.65,4.15,1.16,1);
+// Мәтін: сөз айтылғанда соғып шығады
+const hit=(id,at,s=1.35)=>tl.fromTo(id,{opacity:0,scale:s},{opacity:1,scale:1,duration:.2,ease:"power4.out"},at);
+const up=(id,at)=>tl.fromTo(id,{opacity:0,y:50},{opacity:1,y:0,duration:.25,ease:"power3.out"},at);
+tl.fromTo("#t0b",{scale:1},{scale:1.1,duration:.14,ease:"power2.out",yoyo:true,repeat:1},1.3);
+hit("#t0c",2.55);
+up("#t1a",3.2);hit("#t1b",4.04);up("#t1c",5.38);hit("#t1d",5.86);
+up("#t2a",6.5);hit("#t2b",7.12);
+up("#t3a",8.43);hit("#t3b",9.3,1.2);["#l1","#l2","#l3","#l4"].forEach((l,i)=>up(l,9.65+i*.24));hit("#t3c",10.74);
+up("#t4a",12.4);up("#t4b",12.5);up("#t4c",14.1);
+hit("#t5a",15.72,1.2);hit("#t5d",16.2,1.15);up("#t5e",16.3);up("#t5f",16.4);up("#t5b",17);up("#t5c",17.25);
+// Ұшқындар: тек уақытқа тәуелді, сондықтан әр рендер бірдей
+const cx=document.getElementById("embers").getContext("2d"),r=n=>{const v=Math.sin(n*127.1+3.7)*43758.5453;return v-Math.floor(v)};
+const E=Array.from({length:55},(_,i)=>({x:r(i)*1080,p:r(i+99),v:.16+r(i+200)*.26,s:2+r(i+300)*4.5,w:20+r(i+400)*60}));
+const draw=()=>{const t=tl.time();cx.clearRect(0,0,1080,1920);cx.globalCompositeOperation="lighter";
+  for(const e of E){const k=(e.p+t*e.v)%1,y=1960-k*1500,x=e.x+Math.sin(t*2+e.p*20)*e.w,a=Math.min(1,k*8)*(1-k);
+    cx.fillStyle=`rgba(255,120,30,${a*.22})`;cx.beginPath();cx.arc(x,y,e.s*3,0,7);cx.fill();
+    cx.fillStyle=`rgba(255,190,90,${a})`;cx.beginPath();cx.arc(x,y,e.s,0,7);cx.fill()}};
+tl.eventCallback("onUpdate",draw);tl.to({},{duration:.01},19.79);draw();
+window.__timelines["main"]=tl;
+</script>
+</body>
+</html>
