@@ -1,4 +1,4 @@
-const V='marinad-c6f0a320e6',F=["./", "manifest.webmanifest", "marinad.jpg", "icon-192.png", "icon-512.png", "rubik-cyrillic-ext-wght-normal.woff2", "rubik-cyrillic-wght-normal.woff2", "rubik-latin-wght-normal.woff2"];
+const V='marinad-8ac9eb625a',F=["./", "manifest.webmanifest", "marinad.jpg", "icon-192.png", "icon-512.png", "rubik-cyrillic-ext-wght-normal.woff2", "rubik-cyrillic-wght-normal.woff2", "rubik-latin-wght-normal.woff2"];
 addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(F)).then(()=>skipWaiting())));
 addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('marinad-')&&x!==V).map(x=>caches.delete(x)))).then(()=>clients.claim())));
 // Бет: алдымен интернеттен (баға жаңа болсын), болмаса сақталғаны. Қалғаны: сақталғаннан.
